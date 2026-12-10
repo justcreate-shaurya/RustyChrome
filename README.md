@@ -83,10 +83,4 @@ The original GTK3/WebKitGTK shell lives in [`src/main.rs`](src/main.rs) and can 
 
 ---
 
-## Documentation
-
-- [`docs/WINDOWS.md`](docs/WINDOWS.md) — Windows requirements, static CRT build, and limitations
-- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — Shared `rc-core` and shell architecture
-- [`docs/PRIVACY.md`](docs/PRIVACY.md) — Privacy claims and verification status
-- [`docs/SECURITY-REVIEW.md`](docs/SECURITY-REVIEW.md) — Threat model and attack surface
-- [`SECURITY.md`](SECURITY.md) — Supported versions and vulnerability reporting
+Inspired by RustChrome
