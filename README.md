@@ -6,7 +6,6 @@
     Chrome muscle memory over native Win32 + WebView2 — zero telemetry, zero Electron, zero bloat.
   </p>
   <p>
-    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-3b82f6.svg?style=flat-square" alt="MIT License"></a>
     <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D6?style=flat-square" alt="Windows 10/11">
     <img src="https://img.shields.io/badge/rust-Win32%20%2B%20WebView2-f97316?style=flat-square" alt="Rust + WebView2">
   </p>
@@ -91,5 +90,3 @@ The original GTK3/WebKitGTK shell lives in [`src/main.rs`](src/main.rs) and can 
 - [`docs/PRIVACY.md`](docs/PRIVACY.md) — Privacy claims and verification status
 - [`docs/SECURITY-REVIEW.md`](docs/SECURITY-REVIEW.md) — Threat model and attack surface
 - [`SECURITY.md`](SECURITY.md) — Supported versions and vulnerability reporting
-
-**License:** [MIT](LICENSE)
