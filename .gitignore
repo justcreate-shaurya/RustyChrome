@@ -1,0 +1,13 @@
+target/
+dist/
+dist_qa/
+*.swp/
+dist_qa/
+dist_qa*/
+rel/
+# Root-only: an unanchored `rel*/` also matched docs/releases/ and silently kept
+# the release notes out of the repository. 0.2.1's notes were lost this way.
+/rel*/
+fmt_out/
+.wiki-work/
+fp/
